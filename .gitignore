@@ -236,4 +236,4 @@ pyrightconfig.json
 .history
 .ionide
 
-# End of https://www.toptal.com/developers/gitignore/api/visualstudiocode,jupyternotebooks,python,octave
+# End of https://www.toptal.com/developers/gitignore/api/visualstudiocode,jupyternotebooks,python,octave.DS_Store
